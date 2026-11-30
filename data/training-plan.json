@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.2",
-  "updatedAt": "2026-11-30T15:15:11.278Z",
+  "updatedAt": "2026-11-30T15:23:42.145Z",
   "timezone": "America/Indiana/Indianapolis",
   "season": {
     "goal": "Fat & Skinny Tire Fest 2027",
@@ -710,7 +710,7 @@
         "startDate": "2026-11-30",
         "endDate": "2026-12-06",
         "label": "Threshold + Repeatability · Consolidation",
-        "emphasis": "Count Monday's completed ride; Wednesday controlled threshold and Friday race. Three weekday rides; absorb load before travel.",
+        "emphasis": "Count Monday's completed ride; Wednesday FTP ramp test and Friday Zwift race simulation. Keep Thursday easy and weekends ride-free.",
         "rideTarget": 3,
         "qualitySessions": 2,
         "workouts": [
@@ -730,8 +730,8 @@
           },
           {
             "day": "WED",
-            "title": "Threshold consolidation · 2×12",
-            "detail": "60 min: 12 min progressive warm-up at 120–180 W; 2×12 min at 226–234 W (92–95% FTP 246 W), 5 min easy at 115–140 W between; 14 min endurance at 145–165 W; 5 min cooldown at 100–125 W. During the 14 min endurance include 3×10 sec relaxed fast-cadence efforts at 280–320 W with at least 2 min easy between, only if fresh. Controlled sustained power without adding another demanding day. If fatigue persists replace work with easy Z2.",
+            "title": "Zwift FTP Ramp Test",
+            "detail": "Use the Zwift FTP Ramp Test workout and follow its built-in warm-up and ramps. Cool down easily for 10–15 minutes. This replaces 2×12 threshold and optional spin-ups; no extra hard efforts.",
             "kind": "hard",
             "rideExpected": true
           },

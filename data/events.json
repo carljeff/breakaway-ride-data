@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-11-23T15:11:16.212Z",
+  "updatedAt": "2026-11-30T15:15:20.859Z",
   "homeBase": "Indianapolis, IN",
   "preferences": {
     "includedTypes": [
@@ -50,7 +50,7 @@
         {
           "name": "Kosciusko County Velo",
           "url": "https://kcvcycling.org/events/fat-skinny-tire-fest/",
-          "checkedAt": "2026-11-23"
+          "checkedAt": "2026-11-30"
         },
         {
           "name": "Kosciusko County Velo · preliminary schedule",
@@ -58,7 +58,7 @@
           "checkedAt": "2026-11-16"
         }
       ],
-      "lastVerifiedAt": "2026-11-23",
+      "lastVerifiedAt": "2026-11-30",
       "relevanceTags": [
         "A-event",
         "Indiana",
@@ -104,7 +104,7 @@
         {
           "name": "Indy Cycloplex · Track",
           "url": "https://indycycloplex.com/track",
-          "checkedAt": "2026-11-23"
+          "checkedAt": "2026-11-30"
         },
         {
           "name": "BikeReg · 2026 event overview",
@@ -112,7 +112,7 @@
           "checkedAt": "2026-11-09"
         }
       ],
-      "lastVerifiedAt": "2026-11-23",
+      "lastVerifiedAt": "2026-11-30",
       "relevanceTags": [
         "Major Taylor Velodrome",
         "Local",
@@ -149,7 +149,7 @@
         {
           "name": "BikeReg",
           "url": "https://www.bikereg.com/inkyroad",
-          "checkedAt": "2026-11-23"
+          "checkedAt": "2026-11-30"
         },
         {
           "name": "USA Cycling · State and Regional Championships",
@@ -199,10 +199,10 @@
         {
           "name": "Northern Illinois Cycling Index",
           "url": "https://nicyc.com/",
-          "checkedAt": "2026-11-23"
+          "checkedAt": "2026-11-30"
         }
       ],
-      "lastVerifiedAt": "2026-11-23",
+      "lastVerifiedAt": "2026-11-30",
       "relevanceTags": [
         "Road race",
         "State championship",
@@ -239,7 +239,7 @@
         {
           "name": "Northern Illinois Cycling Index",
           "url": "https://nicyc.com/",
-          "checkedAt": "2026-11-16"
+          "checkedAt": "2026-11-30"
         },
         {
           "name": "2026 organizer page",
@@ -254,15 +254,15 @@
         {
           "name": "FA.S.T Endurance · 2027 series",
           "url": "https://www.fastendurance.com/marc",
-          "checkedAt": "2026-11-23"
+          "checkedAt": "2026-11-30"
         },
         {
           "name": "RunSignup · 2027 series",
           "url": "https://runsignup.com/Race/IL/GardenPrairie/MARC",
-          "checkedAt": "2026-11-16"
+          "checkedAt": "2026-11-30"
         }
       ],
-      "lastVerifiedAt": "2026-11-23",
+      "lastVerifiedAt": "2026-11-30",
       "relevanceTags": [
         "Road race",
         "Cat 4",
@@ -337,7 +337,7 @@
       "categories": [
         "2027 fields TBD"
       ],
-      "lastVerifiedAt": "2026-11-23",
+      "lastVerifiedAt": "2026-11-30",
       "relevanceScore": 85,
       "relevanceTags": [
         "Spring tune-up",
@@ -353,7 +353,7 @@
         {
           "name": "RacePenguin · 2026 event",
           "url": "https://racepenguin.com/events/battle-of-bluelicks/",
-          "checkedAt": "2026-11-23"
+          "checkedAt": "2026-11-30"
         },
         {
           "name": "BikeReg · past edition",
@@ -386,7 +386,7 @@
         "Preliminary Masters 40+ / 50+",
         "Final field grouping pending"
       ],
-      "lastVerifiedAt": "2026-11-23",
+      "lastVerifiedAt": "2026-11-30",
       "relevanceScore": 79,
       "relevanceTags": [
         "MARC",
@@ -399,12 +399,12 @@
         {
           "name": "FA.S.T Endurance · 2027 series",
           "url": "https://www.fastendurance.com/marc",
-          "checkedAt": "2026-11-23"
+          "checkedAt": "2026-11-30"
         },
         {
           "name": "RunSignup · 2027 series",
           "url": "https://runsignup.com/Race/IL/GardenPrairie/MARC",
-          "checkedAt": "2026-11-16"
+          "checkedAt": "2026-11-30"
         }
       ]
     },
@@ -427,7 +427,7 @@
         "Preliminary Masters 40+ / 50+",
         "Final field grouping pending"
       ],
-      "lastVerifiedAt": "2026-11-23",
+      "lastVerifiedAt": "2026-11-30",
       "relevanceScore": 78,
       "relevanceTags": [
         "MARC",
@@ -440,12 +440,12 @@
         {
           "name": "FA.S.T Endurance · 2027 series",
           "url": "https://www.fastendurance.com/marc",
-          "checkedAt": "2026-11-23"
+          "checkedAt": "2026-11-30"
         },
         {
           "name": "RunSignup · 2027 series",
           "url": "https://runsignup.com/Race/IL/GardenPrairie/MARC",
-          "checkedAt": "2026-11-16"
+          "checkedAt": "2026-11-30"
         }
       ]
     }

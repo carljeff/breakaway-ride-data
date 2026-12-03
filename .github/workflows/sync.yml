@@ -49,72 +49,89 @@ jobs:
             echo "::error::Breakaway Strava import returned HTTP $status."
             exit 1
           fi
-      - name: Fetch privacy-filtered ride data
-        if: github.event_name == 'workflow_dispatch' || steps.eastern.outputs.is_ten == 'true'
-        run: |
-          mkdir -p data
-          curl --fail --silent --show-error --retry 3 --header 'Cache-Control: no-cache' \
-            "https://jeffs-cycling-progress.carl-jeff.chatgpt.site/api/chat/rides/latest" \
-            --output data/latest.json
-          curl --fail --silent --show-error --retry 3 --header 'Cache-Control: no-cache' \
-            "https://jeffs-cycling-progress.carl-jeff.chatgpt.site/api/chat/rides/recent?limit=20" \
-            --output data/recent.json
-          jq -e '.privacy.gpsCoordinatesIncluded == false and .privacy.routeTraceIncluded == false and .privacy.credentialsIncluded == false' data/latest.json >/dev/null
-          jq -e '.privacy.gpsCoordinatesIncluded == false and .privacy.routeTraceIncluded == false and .privacy.credentialsIncluded == false' data/recent.json >/dev/null
-      - name: Refresh history and analysis
+      - name: Generate and publish updated snapshots
         if: github.event_name == 'workflow_dispatch' || steps.eastern.outputs.is_ten == 'true'
         run: |
           set -euo pipefail
-          base="https://jeffs-cycling-progress.carl-jeff.chatgpt.site/api/chat/rides"
-          mkdir -p data/history
-          tmp="$(mktemp -d)"
-          trap 'rm -rf "$tmp"' EXIT
-          fetch_safe() {
-            curl --fail --silent --show-error --max-time 120 --retry 2 --header 'Cache-Control: no-cache' "${base}$1" --output "$2"
-            jq -e '.privacy | .gpsCoordinatesIncluded == false and .routeTraceIncluded == false and .credentialsIncluded == false' "$2" >/dev/null
-          }
-          fetch_safe '/history/index' "$tmp/index.json"
-          expected="$(jq -r '.ride.id // empty' data/latest.json)"
-          if [ -n "$expected" ]; then
-            expected_date="$(jq -r '.ride.startTime[0:10]' data/latest.json)"
-            jq -e --arg day "$expected_date" '.latestRideDate == $day' "$tmp/index.json" >/dev/null
-            jq -e --arg id "$expected" '.rides[0].id == $id' data/recent.json >/dev/null
-          fi
-          jq -e '(.availableYears | type == "array") and (.totalActivities >= 0)' "$tmp/index.json" >/dev/null
-          while read -r year; do
-            [[ "$year" =~ ^[0-9]{4}$ ]]
-            fetch_safe "/history/$year" "$tmp/$year.json"
-            jq -e --argjson year "$year" '.year == $year and .count == (.rides|length) and ([.rides[].id]|length == (unique|length))' "$tmp/$year.json" >/dev/null
-            destination="data/history/$year.json"
-            if ! diff -q <(jq -S 'del(.generatedAt)' "$tmp/$year.json") <(jq -S 'del(.generatedAt)' "$destination" 2>/dev/null) >/dev/null; then
-              mv "$tmp/$year.json" "$destination"
-            fi
-          done < <(jq -r '.availableYears[]' "$tmp/index.json")
-          if [ -n "$expected" ]; then
-            jq -e --arg id "$expected" '.rides[0].id == $id' "data/history/${expected_date:0:4}.json" >/dev/null
-          fi
-          fetch_safe '/analysis?limit=20&windowDays=14' data/recent-analysis.json
-          jq -e '.analysis.analysisMode == "read_only" and .analysis.autoPlanChangesEnabled == false' data/recent-analysis.json >/dev/null
-          fetch_safe '/climbing-stats' data/climbing-stats.json
-          mv "$tmp/index.json" data/history/index.json
-      - name: Test Pebble calorie feed generator
-        if: github.event_name == 'workflow_dispatch' || steps.eastern.outputs.is_ten == 'true'
-        run: |
-          node prototype/pebble-calories/calorie-bridge.test.js
-          node prototype/pebble-calories/generate-feed.test.js
-      - name: Generate Pebble calorie feed
-        if: github.event_name == 'workflow_dispatch' || steps.eastern.outputs.is_ten == 'true'
-        run: |
-          node prototype/pebble-calories/generate-feed.js data/recent.json data/pebble-calories.json
-          jq -e '.schemaVersion == 1 and (.date | type == "string") and (.workouts | type == "array") and (.cyclingCalories | type == "number")' data/pebble-calories.json >/dev/null
-      - name: Publish updated snapshots
-        if: github.event_name == 'workflow_dispatch' || steps.eastern.outputs.is_ten == 'true'
-        run: |
           git config user.name "breakaway-data-bot"
           git config user.email "breakaway-data-bot@users.noreply.github.com"
-          git add data/latest.json data/recent.json data/pebble-calories.json data/history data/recent-analysis.json data/climbing-stats.json
-          git diff --cached --quiet || git commit -m "Update Breakaway ride data"
-          git push
+
+          generate_snapshots() (
+            mkdir -p data
+            curl --fail --silent --show-error --retry 3 --header 'Cache-Control: no-cache' \
+              "https://jeffs-cycling-progress.carl-jeff.chatgpt.site/api/chat/rides/latest" \
+              --output data/latest.json
+            curl --fail --silent --show-error --retry 3 --header 'Cache-Control: no-cache' \
+              "https://jeffs-cycling-progress.carl-jeff.chatgpt.site/api/chat/rides/recent?limit=20" \
+              --output data/recent.json
+            jq -e '.privacy.gpsCoordinatesIncluded == false and .privacy.routeTraceIncluded == false and .privacy.credentialsIncluded == false' data/latest.json >/dev/null
+            jq -e '.privacy.gpsCoordinatesIncluded == false and .privacy.routeTraceIncluded == false and .privacy.credentialsIncluded == false' data/recent.json >/dev/null
+
+            base="https://jeffs-cycling-progress.carl-jeff.chatgpt.site/api/chat/rides"
+            mkdir -p data/history
+            tmp="$(mktemp -d)"
+            trap 'rm -rf "$tmp"' EXIT
+            fetch_safe() {
+              curl --fail --silent --show-error --max-time 120 --retry 2 --header 'Cache-Control: no-cache' "${base}$1" --output "$2"
+              jq -e '.privacy | .gpsCoordinatesIncluded == false and .routeTraceIncluded == false and .credentialsIncluded == false' "$2" >/dev/null
+            }
+            fetch_safe '/history/index' "$tmp/index.json"
+            expected="$(jq -r '.ride.id // empty' data/latest.json)"
+            if [ -n "$expected" ]; then
+              expected_date="$(jq -r '.ride.startTime[0:10]' data/latest.json)"
+              jq -e --arg day "$expected_date" '.latestRideDate == $day' "$tmp/index.json" >/dev/null
+              jq -e --arg id "$expected" '.rides[0].id == $id' data/recent.json >/dev/null
+            fi
+            jq -e '(.availableYears | type == "array") and (.totalActivities >= 0)' "$tmp/index.json" >/dev/null
+            while read -r year; do
+              [[ "$year" =~ ^[0-9]{4}$ ]]
+              fetch_safe "/history/$year" "$tmp/$year.json"
+              jq -e --argjson year "$year" '.year == $year and .count == (.rides|length) and ([.rides[].id]|length == (unique|length))' "$tmp/$year.json" >/dev/null
+              destination="data/history/$year.json"
+              if ! diff -q <(jq -S 'del(.generatedAt)' "$tmp/$year.json") <(jq -S 'del(.generatedAt)' "$destination" 2>/dev/null) >/dev/null; then
+                mv "$tmp/$year.json" "$destination"
+              fi
+            done < <(jq -r '.availableYears[]' "$tmp/index.json")
+            if [ -n "$expected" ]; then
+              jq -e --arg id "$expected" '.rides[0].id == $id' "data/history/${expected_date:0:4}.json" >/dev/null
+            fi
+            fetch_safe '/analysis?limit=20&windowDays=14' data/recent-analysis.json
+            jq -e '.analysis.analysisMode == "read_only" and .analysis.autoPlanChangesEnabled == false' data/recent-analysis.json >/dev/null
+            fetch_safe '/climbing-stats' data/climbing-stats.json
+            mv "$tmp/index.json" data/history/index.json
+
+            node prototype/pebble-calories/calorie-bridge.test.js
+            node prototype/pebble-calories/generate-feed.test.js
+            node prototype/pebble-calories/generate-feed.js data/recent.json data/pebble-calories.json
+            jq -e '.schemaVersion == 1 and (.date | type == "string") and (.workouts | type == "array") and (.cyclingCalories | type == "number")' data/pebble-calories.json >/dev/null
+          )
+
+          # Regenerate on top of the current branch instead of replaying stale
+          # generated files over snapshots that another writer may have published.
+          git fetch --no-tags origin "$GITHUB_REF"
+          base="$(git rev-parse FETCH_HEAD)"
+          for attempt in 1 2 3; do
+            git reset --hard "$base"
+            generate_snapshots
+            git add data/latest.json data/recent.json data/pebble-calories.json data/history data/recent-analysis.json data/climbing-stats.json
+            git diff --cached --quiet || git commit -m "Update Breakaway ride data"
+            if git push origin "HEAD:$GITHUB_REF"; then
+              exit 0
+            fi
+
+            git fetch --no-tags origin "$GITHUB_REF"
+            latest="$(git rev-parse FETCH_HEAD)"
+            if [[ "$latest" == "$base" ]]; then
+              echo "::error::Snapshot push failed without a remote branch update."
+              exit 1
+            fi
+            if [[ "$attempt" == 3 ]]; then
+              echo "::error::Snapshot publication did not catch up after three attempts."
+              exit 1
+            fi
+            echo "::notice::Branch moved during publication; regenerating snapshots (attempt $((attempt + 1)) of 3)."
+            base="$latest"
+          done
 
       - name: Record relay publication
         if: github.event_name == 'workflow_dispatch' || steps.eastern.outputs.is_ten == 'true'

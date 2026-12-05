@@ -1,15 +1,7 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-04",
-  "workouts": [
-    {
-      "id": "ride_5023760b08808b6c4e59",
-      "start": "2026-12-04T13:11:33.000Z",
-      "end": "2026-12-04T14:01:49.000Z",
-      "calories": 612,
-      "source": "power_estimate"
-    }
-  ],
-  "cyclingCalories": 612,
+  "date": "2026-12-05",
+  "workouts": [],
+  "cyclingCalories": 0,
   "accuracyNote": "power_estimate calories are approximations, not Apple Health active energy"
 }

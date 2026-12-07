@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-11-30T15:15:20.859Z",
+  "updatedAt": "2026-12-07T15:20:37.145Z",
   "homeBase": "Indianapolis, IN",
   "preferences": {
     "includedTypes": [
@@ -50,7 +50,7 @@
         {
           "name": "Kosciusko County Velo",
           "url": "https://kcvcycling.org/events/fat-skinny-tire-fest/",
-          "checkedAt": "2026-11-30"
+          "checkedAt": "2026-12-07"
         },
         {
           "name": "Kosciusko County Velo · preliminary schedule",
@@ -58,7 +58,7 @@
           "checkedAt": "2026-11-16"
         }
       ],
-      "lastVerifiedAt": "2026-11-30",
+      "lastVerifiedAt": "2026-12-07",
       "relevanceTags": [
         "A-event",
         "Indiana",
@@ -110,9 +110,14 @@
           "name": "BikeReg · 2026 event overview",
           "url": "https://www.bikereg.com/major-taylor-race-league?nc=1",
           "checkedAt": "2026-11-09"
+        },
+        {
+          "name": "Indy Cycloplex · Major Taylor Race League",
+          "url": "https://indycycloplex.com/major-taylor-race-league",
+          "checkedAt": "2026-12-07"
         }
       ],
-      "lastVerifiedAt": "2026-11-30",
+      "lastVerifiedAt": "2026-12-07",
       "relevanceTags": [
         "Major Taylor Velodrome",
         "Local",
@@ -199,7 +204,7 @@
         {
           "name": "Northern Illinois Cycling Index",
           "url": "https://nicyc.com/",
-          "checkedAt": "2026-11-30"
+          "checkedAt": "2026-12-07"
         }
       ],
       "lastVerifiedAt": "2026-11-30",
@@ -232,14 +237,14 @@
         "Preliminary Masters 40+ / 50+",
         "Final field grouping pending"
       ],
-      "status": "announced",
+      "status": "registration-open",
       "registrationUrl": "https://runsignup.com/Race/IL/GardenPrairie/MARC",
       "officialUrl": "https://www.fastendurance.com/marc",
       "sources": [
         {
           "name": "Northern Illinois Cycling Index",
           "url": "https://nicyc.com/",
-          "checkedAt": "2026-11-30"
+          "checkedAt": "2026-12-07"
         },
         {
           "name": "2026 organizer page",
@@ -254,15 +259,15 @@
         {
           "name": "FA.S.T Endurance · 2027 series",
           "url": "https://www.fastendurance.com/marc",
-          "checkedAt": "2026-11-30"
+          "checkedAt": "2026-12-07"
         },
         {
           "name": "RunSignup · 2027 series",
           "url": "https://runsignup.com/Race/IL/GardenPrairie/MARC",
-          "checkedAt": "2026-11-30"
+          "checkedAt": "2026-12-07"
         }
       ],
-      "lastVerifiedAt": "2026-11-30",
+      "lastVerifiedAt": "2026-12-07",
       "relevanceTags": [
         "Road race",
         "Cat 4",
@@ -271,7 +276,7 @@
         "State championship"
       ],
       "relevanceScore": 84,
-      "notes": "2027 MARC finale date published. Series-pass registration opens December 1, 2026; final divisions may change. IL/WI championship designation not yet verified for 2027.",
+      "notes": "2027 MARC finale date published. 2027 series-pass registration is listed; final divisions may change. IL/WI championship designation not yet verified for 2027.",
       "historicalBasis": {
         "year": 2026,
         "details": "The 2026 IL/WI road championship offered separate Cat 4 and Masters 40+ fields on a 21.5-mile rural circuit."
@@ -377,7 +382,7 @@
       "city": "Elkhorn",
       "state": "WI",
       "distanceFromIndianapolisMiles": 300,
-      "status": "announced",
+      "status": "registration-open",
       "registrationUrl": "https://runsignup.com/Race/IL/GardenPrairie/MARC",
       "officialUrl": "https://www.fastendurance.com/marc",
       "categories": [
@@ -386,7 +391,7 @@
         "Preliminary Masters 40+ / 50+",
         "Final field grouping pending"
       ],
-      "lastVerifiedAt": "2026-11-30",
+      "lastVerifiedAt": "2026-12-07",
       "relevanceScore": 79,
       "relevanceTags": [
         "MARC",
@@ -394,17 +399,17 @@
         "Cat 4",
         "Masters 40+"
       ],
-      "notes": "Longer travel, but a genuine road race with terrain variety. Series-pass registration opens December 1, 2026.",
+      "notes": "Longer travel, but a genuine road race with terrain variety. Series-pass registration is listed; individual race entries not verified.",
       "sources": [
         {
           "name": "FA.S.T Endurance · 2027 series",
           "url": "https://www.fastendurance.com/marc",
-          "checkedAt": "2026-11-30"
+          "checkedAt": "2026-12-07"
         },
         {
           "name": "RunSignup · 2027 series",
           "url": "https://runsignup.com/Race/IL/GardenPrairie/MARC",
-          "checkedAt": "2026-11-30"
+          "checkedAt": "2026-12-07"
         }
       ]
     },
@@ -418,7 +423,7 @@
       "city": "Stillman Valley (registration listing; organizer venue TBD)",
       "state": "IL",
       "distanceFromIndianapolisMiles": 230,
-      "status": "announced",
+      "status": "registration-open",
       "registrationUrl": "https://runsignup.com/Race/IL/GardenPrairie/MARC",
       "officialUrl": "https://www.fastendurance.com/marc",
       "categories": [
@@ -427,7 +432,7 @@
         "Preliminary Masters 40+ / 50+",
         "Final field grouping pending"
       ],
-      "lastVerifiedAt": "2026-11-30",
+      "lastVerifiedAt": "2026-12-07",
       "relevanceScore": 78,
       "relevanceTags": [
         "MARC",
@@ -435,17 +440,62 @@
         "Cat 4",
         "Masters 40+"
       ],
-      "notes": "Registration page names Stillman Valley; organizer still says venue to be announced. Confirm location before travel. Series-pass registration opens December 1, 2026.",
+      "notes": "Registration page names Stillman Valley; organizer still says venue to be announced. Confirm location before travel. Series-pass registration is listed; individual race entries not verified.",
       "sources": [
         {
           "name": "FA.S.T Endurance · 2027 series",
           "url": "https://www.fastendurance.com/marc",
-          "checkedAt": "2026-11-30"
+          "checkedAt": "2026-12-07"
         },
         {
           "name": "RunSignup · 2027 series",
           "url": "https://runsignup.com/Race/IL/GardenPrairie/MARC",
-          "checkedAt": "2026-11-30"
+          "checkedAt": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "candy-stripe-classic-road-2027",
+      "name": "Candy Stripe Classic · road race",
+      "type": "Road",
+      "status": "watching",
+      "startDate": null,
+      "endDate": null,
+      "dateLabel": "2027 edition not yet verified",
+      "city": "Bloomington",
+      "state": "IN",
+      "distanceFromIndianapolisMiles": 52,
+      "officialUrl": "https://www.inkycycling.com/races-2026.html",
+      "registrationUrl": null,
+      "categories": [
+        "Historical open Men Cat 4/5",
+        "Historical Men Masters 35+",
+        "2027 categories TBD"
+      ],
+      "lastVerifiedAt": "2026-12-07",
+      "relevanceScore": 91,
+      "relevanceTags": [
+        "Indiana",
+        "Spring tune-up",
+        "Cat 4",
+        "Masters",
+        "Road race"
+      ],
+      "notes": "Nearby early-season road-race option if it returns; exclude criterium and time-trial components.",
+      "historicalBasis": {
+        "year": 2026,
+        "details": "March 7 road race included non-collegiate fields."
+      },
+      "sources": [
+        {
+          "name": "INKY Cycling · historical calendar",
+          "url": "https://www.inkycycling.com/races-2026.html",
+          "checkedAt": "2026-12-07"
+        },
+        {
+          "name": "BikeReg · 2026 registration",
+          "url": "https://www.bikereg.com/candy-stripe-classic-2026",
+          "checkedAt": "2026-12-07"
         }
       ]
     }

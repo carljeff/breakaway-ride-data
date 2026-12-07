@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.2",
-  "updatedAt": "2026-12-01T19:04:41.959Z",
+  "updatedAt": "2026-12-07T15:20:39.499Z",
   "timezone": "America/Indiana/Indianapolis",
   "season": {
     "goal": "Fat & Skinny Tire Fest 2027",
@@ -766,6 +766,65 @@
             "title": "Family / travel",
             "detail": "No ride; Key West trip begins.",
             "kind": "family",
+            "rideExpected": false
+          }
+        ]
+      },
+      {
+        "startDate": "2026-12-07",
+        "endDate": "2026-12-13",
+        "label": "Threshold + Repeatability · Week 1 · re-entry",
+        "emphasis": "Use the new 261 W test result conservatively, with a light return and Friday race simulation.",
+        "rideTarget": 3,
+        "qualitySessions": 2,
+        "workouts": [
+          {
+            "day": "MON",
+            "title": "Rest",
+            "detail": "No ride scheduled.",
+            "kind": "recovery",
+            "rideExpected": false
+          },
+          {
+            "day": "TUE",
+            "title": "Rest",
+            "detail": "No ride scheduled.",
+            "kind": "recovery",
+            "rideExpected": false
+          },
+          {
+            "day": "WED",
+            "title": "Easy endurance",
+            "detail": "60 min: 10 min at 120–150 W, 45 min at 145–170 W, 5 min at 105–130 W. Get moving without adding fatigue.",
+            "kind": "steady",
+            "rideExpected": true
+          },
+          {
+            "day": "THU",
+            "title": "Controlled sustained power",
+            "detail": "60 min: 15 min at 125–175 W; 2×10 min at 225–235 W with 5 min at 115–140 W between; 12 min at 140–160 W; 8 min at 105–130 W. If legs are flat, replace the work with easy endurance. No heavy leg strength.",
+            "kind": "hard",
+            "rideExpected": true
+          },
+          {
+            "day": "FRI",
+            "title": "Zwift race simulation",
+            "detail": "60 min: 12 min at 125–185 W including 3×10 sec at 290–330 W with 50 sec easy; ~40 min race; 8 min at 105–130 W. When tactically useful, aim for one 2 min effort at 280–305 W or one 30 sec effort at 330–380 W, not extra intervals.",
+            "kind": "key",
+            "rideExpected": true
+          },
+          {
+            "day": "SAT",
+            "title": "Rest",
+            "detail": "No ride scheduled.",
+            "kind": "recovery",
+            "rideExpected": false
+          },
+          {
+            "day": "SUN",
+            "title": "Rest",
+            "detail": "No ride scheduled.",
+            "kind": "recovery",
             "rideExpected": false
           }
         ]

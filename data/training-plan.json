@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.2",
-  "updatedAt": "2026-12-07T15:20:39.499Z",
+  "updatedAt": "2026-12-14T15:12:39.299Z",
   "timezone": "America/Indiana/Indianapolis",
   "season": {
     "goal": "Fat & Skinny Tire Fest 2027",
@@ -810,6 +810,65 @@
             "day": "FRI",
             "title": "Zwift race simulation",
             "detail": "60 min: 12 min at 125–185 W including 3×10 sec at 290–330 W with 50 sec easy; ~40 min race; 8 min at 105–130 W. When tactically useful, aim for one 2 min effort at 280–305 W or one 30 sec effort at 330–380 W, not extra intervals.",
+            "kind": "key",
+            "rideExpected": true
+          },
+          {
+            "day": "SAT",
+            "title": "Rest",
+            "detail": "No ride scheduled.",
+            "kind": "recovery",
+            "rideExpected": false
+          },
+          {
+            "day": "SUN",
+            "title": "Rest",
+            "detail": "No ride scheduled.",
+            "kind": "recovery",
+            "rideExpected": false
+          }
+        ]
+      },
+      {
+        "startDate": "2026-12-14",
+        "endDate": "2026-12-20",
+        "label": "Threshold + Repeatability · Week 2",
+        "emphasis": "Count Monday’s recorded work; progress sustained work only if recovered and keep Friday race-specific.",
+        "rideTarget": 3,
+        "qualitySessions": 2,
+        "workouts": [
+          {
+            "day": "MON",
+            "title": "Zwift block · completed",
+            "detail": "62:55 across three recordings (Tempus Fugit, Fine and Sandy, Classique). Count as one training day; add no intervals.",
+            "kind": "steady",
+            "rideExpected": true
+          },
+          {
+            "day": "TUE",
+            "title": "Rest",
+            "detail": "No ride scheduled.",
+            "kind": "recovery",
+            "rideExpected": false
+          },
+          {
+            "day": "WED",
+            "title": "Threshold repeatability · 2×12",
+            "detail": "60 min: 12 min at 125–180 W; 2×12 min at 230–240 W with 5 min at 115–140 W between; 11 min at 145–165 W; 8 min at 105–130 W. Hold both reps even. If not recovered, substitute easy endurance.",
+            "kind": "hard",
+            "rideExpected": true
+          },
+          {
+            "day": "THU",
+            "title": "Rest",
+            "detail": "No ride or heavy leg training.",
+            "kind": "recovery",
+            "rideExpected": false
+          },
+          {
+            "day": "FRI",
+            "title": "Zwift race simulation",
+            "detail": "60 min: 12 min at 125–185 W with 3×10 sec at 290–330 W, 50 sec easy between; ~40 min race; 8 min at 105–130 W. When tactically useful, take one 30 sec surge at 330–380 W or a 2 min move at 280–305 W; recover in the draft. No add-on intervals.",
             "kind": "key",
             "rideExpected": true
           },

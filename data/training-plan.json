@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.2",
-  "updatedAt": "2026-12-14T15:12:39.299Z",
+  "updatedAt": "2026-12-21T15:18:46.802Z",
   "timezone": "America/Indiana/Indianapolis",
   "season": {
     "goal": "Fat & Skinny Tire Fest 2027",
@@ -883,6 +883,65 @@
             "day": "SUN",
             "title": "Rest",
             "detail": "No ride scheduled.",
+            "kind": "recovery",
+            "rideExpected": false
+          }
+        ]
+      },
+      {
+        "startDate": "2026-12-21",
+        "endDate": "2026-12-27",
+        "label": "Threshold + Repeatability · Week 3",
+        "emphasis": "Progress sustained work if recovered; keep holiday race flexible and weekends off.",
+        "rideTarget": 3,
+        "qualitySessions": 2,
+        "workouts": [
+          {
+            "day": "MON",
+            "title": "Aerobic endurance",
+            "detail": "60 min: 10 min at 120–150 W; 45 min at 150–175 W; 5 min at 105–130 W. If already riding the Volcano badge session, let it replace this ride, not supplement it.",
+            "kind": "steady",
+            "rideExpected": true
+          },
+          {
+            "day": "TUE",
+            "title": "Rest",
+            "detail": "No ride.",
+            "kind": "recovery",
+            "rideExpected": false
+          },
+          {
+            "day": "WED",
+            "title": "Threshold repeatability · 2×14",
+            "detail": "60 min: 12 min at 125–180 W; 2×14 min at 232–242 W with 5 min at 115–140 W between; 8 min at 145–165 W; 7 min at 105–130 W. If Monday runs long or legs are heavy, do 2×10 at 225–235 W and replace omitted minutes with easy spinning.",
+            "kind": "hard",
+            "rideExpected": true
+          },
+          {
+            "day": "THU",
+            "title": "Rest",
+            "detail": "No ride or heavy legs.",
+            "kind": "recovery",
+            "rideExpected": false
+          },
+          {
+            "day": "FRI",
+            "title": "Zwift race simulation",
+            "detail": "About 60 min: 12 min at 125–185 W including 3×10 sec at 290–330 W, 50 sec easy between; 40 min race or simulation; 8 min at 105–130 W. Use one 30 sec move at 330–380 W or one 2 min move at 280–305 W when useful; recover in draft. If no suitable start, simulate with 2×(12 min at 205–225 W, 2 min at 280–300 W, 30 sec at 330–360 W, 5:30 at 125–155 W).",
+            "kind": "key",
+            "rideExpected": true
+          },
+          {
+            "day": "SAT",
+            "title": "Rest",
+            "detail": "No ride.",
+            "kind": "recovery",
+            "rideExpected": false
+          },
+          {
+            "day": "SUN",
+            "title": "Rest",
+            "detail": "No ride.",
             "kind": "recovery",
             "rideExpected": false
           }

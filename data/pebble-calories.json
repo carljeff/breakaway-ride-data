@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "workouts": [
     {
-      "id": "ride_e2854aeb348855285957",
-      "start": "2026-12-22T12:38:52.000Z",
-      "end": "2026-12-22T12:57:43.000Z",
-      "calories": 215,
+      "id": "ride_8c297e4751f0bd961d41",
+      "start": "2026-12-23T12:13:46.000Z",
+      "end": "2026-12-23T12:35:01.000Z",
+      "calories": 266,
       "source": "power_estimate"
     },
     {
-      "id": "ride_22931f7618f59f9d4a76",
-      "start": "2026-12-22T12:58:07.000Z",
-      "end": "2026-12-22T13:26:29.000Z",
-      "calories": 363,
+      "id": "ride_bfa6772da68cdc4faf47",
+      "start": "2026-12-23T12:35:25.000Z",
+      "end": "2026-12-23T12:50:45.000Z",
+      "calories": 194,
       "source": "power_estimate"
     }
   ],
-  "cyclingCalories": 578,
+  "cyclingCalories": 460,
   "accuracyNote": "power_estimate calories are approximations, not Apple Health active energy"
 }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.2",
-  "updatedAt": "2026-12-21T15:18:46.802Z",
+  "updatedAt": "2026-12-28T15:19:13.459Z",
   "timezone": "America/Indiana/Indianapolis",
   "season": {
     "goal": "Fat & Skinny Tire Fest 2027",
@@ -942,6 +942,65 @@
             "day": "SUN",
             "title": "Rest",
             "detail": "No ride.",
+            "kind": "recovery",
+            "rideExpected": false
+          }
+        ]
+      },
+      {
+        "startDate": "2026-12-28",
+        "endDate": "2027-01-03",
+        "label": "Threshold + Repeatability · Week 4 · Consolidation",
+        "emphasis": "Reduce interval volume after recent riding; preserve sustained power and race repeatability.",
+        "rideTarget": 3,
+        "qualitySessions": 2,
+        "workouts": [
+          {
+            "day": "MON",
+            "title": "Easy endurance",
+            "detail": "60 min: 10 min at 120–145 W; 45 min at 145–170 W; 5 min at 105–130 W. If doing a Rapha 500 ride, count it here and keep it aerobic.",
+            "kind": "steady",
+            "rideExpected": true
+          },
+          {
+            "day": "TUE",
+            "title": "Rest",
+            "detail": "No ride scheduled.",
+            "kind": "recovery",
+            "rideExpected": false
+          },
+          {
+            "day": "WED",
+            "title": "Threshold consolidation · 2×10",
+            "detail": "60 min: 12 min at 125–175 W; 2×10 min at 230–240 W with 5 min at 115–140 W between; 15 min at 145–165 W; 8 min at 105–130 W. If carrying mileage fatigue, replace intervals with easy endurance.",
+            "kind": "hard",
+            "rideExpected": true
+          },
+          {
+            "day": "THU",
+            "title": "Rest",
+            "detail": "No ride or heavy leg training.",
+            "kind": "recovery",
+            "rideExpected": false
+          },
+          {
+            "day": "FRI",
+            "title": "Zwift race simulation",
+            "detail": "60 min: 12 min at 125–185 W including 3×10 sec at 290–330 W with 50 sec easy between; ~40 min race; 8 min at 105–130 W. When tactically useful, one 30 sec at 330–380 W or one 2 min at 280–305 W; recover in draft. No add-on intervals.",
+            "kind": "key",
+            "rideExpected": true
+          },
+          {
+            "day": "SAT",
+            "title": "Rest",
+            "detail": "No ride scheduled.",
+            "kind": "recovery",
+            "rideExpected": false
+          },
+          {
+            "day": "SUN",
+            "title": "Rest",
+            "detail": "No ride scheduled.",
             "kind": "recovery",
             "rideExpected": false
           }
